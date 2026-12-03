@@ -14,7 +14,7 @@ const SOUND_URLS = {
   multMid: "/assets/sounds/mult_mid.ogg",
   multHigh: "/assets/sounds/mult_high.ogg",
   speedUpDraw: "/assets/sounds/evltrb25r.ogg",
-  creditCount: "/assets/sounds/crdtlp2r.ogg",
+  creditCount: "/assets/sounds/RollupSoundType2.ogg",
   creditCountEnd: "/assets/sounds/lstone2r.ogg",
   maxBet: "/assets/sounds/mxbet2r.ogg",
 } as const;
@@ -173,7 +173,9 @@ class SoundManager {
             `Request failed with status ${response.status} ${response.statusText}`,
           );
         }
-        const buffer = await context.decodeAudioData(await response.arrayBuffer());
+        const buffer = await context.decodeAudioData(
+          await response.arrayBuffer(),
+        );
         this.buffers.set(key, buffer);
       } catch (error) {
         console.error(`Failed to preload sound "${key}".`, error);
