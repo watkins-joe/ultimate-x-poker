@@ -10,7 +10,7 @@ function WinMeter({ winCredits, isResolved }: WinMeterProps) {
 
   return (
     <div
-      className={`win-meter casino-font${hasWin ? " is-visible" : ""}`}
+      className={`win-meter credit-meter${hasWin ? " is-visible" : ""}`}
       aria-live="polite"
       aria-hidden={!hasWin}
     >

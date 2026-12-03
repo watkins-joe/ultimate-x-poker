@@ -63,8 +63,9 @@
   gap: 0.5rem;
   padding: 0.1rem 0.15rem 0;
   color: white;
-  font-family: var(--font-paytable);
+  font-family: "Arial";
   font-size: clamp(0.55rem, 2.5vw, 0.8rem);
+  font-weight: 800;
 
   .game-name {
     border: 0;
@@ -96,5 +97,14 @@
     text-align: right;
     white-space: nowrap;
     cursor: pointer;
+  }
+
+  .credit-meter {
+    font-family: "IGTPokerCredit Regular", sans-serif;
+    font-size: inherit;
+    font-weight: 400;
+    color: #bc0033;
+    letter-spacing: 0.15rem;
+    filter: drop-shadow(0.6px 2px #000);
   }
 }

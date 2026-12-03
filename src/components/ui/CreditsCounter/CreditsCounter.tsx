@@ -18,11 +18,15 @@ export function CreditMeter({
     balanceCents === 0 ? 0 : Math.floor(balanceCents / denominationValueCents);
 
   return (
-    <button className="credit-meter" type="button" onClick={onModeChange}>
+    <button
+      className="credit-meter-toggle"
+      type="button"
+      onClick={onModeChange}
+    >
       {creditsMode ? (
-        <output className="casino-font">CREDITS {credits}</output>
+        <output className="credit-meter">CREDIT {credits}</output>
       ) : (
-        <output className="casino-font">
+        <output className="credit-meter">
           CREDIT ${amountDollars.toFixed(2)}
         </output>
       )}

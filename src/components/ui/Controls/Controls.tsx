@@ -128,7 +128,7 @@ function Controls({
       <div className="game-info">
         <button
           aria-label="Reset balance by clicking twice"
-          className={`game-name${isResetConfirmationActive ? " confirming" : ""}`}
+          className={`game-name ${isResetConfirmationActive ? " confirming" : ""}`}
           disabled={isRoundActive}
           onClick={onResetBalance}
           type="button"

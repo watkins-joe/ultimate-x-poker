@@ -7,6 +7,16 @@
 }
 
 @font-face {
+  font-family: "IGTPokerCredit Regular";
+  src:
+    url("/fonts/credit1.woff2") format("woff2"),
+    url("/fonts/credit1.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: "Eurostile Black";
   src: url("/fonts/EurostileBlackRegular.ttf") format("truetype");
   font-weight: 400;
@@ -63,25 +73,17 @@ html {
   background-color: #03001f;
 }
 
-.casino-font {
-  /* Text and Sizing Details */
+.credit-meter {
   font-size: 3rem;
-  font-weight: 900;
-  font-family: "CasinoDisplay";
-  text-transform: uppercase;
-  color: #b61b26; /* Authentic bright retro orange */
-
-  /* Optional: Squashes the text slightly wider to mimic old 4:3 CRT monitors */
-  /* transform: scaleX(1.1); */
+  font-family: "IGTPokerCredit Regular", sans-serif;
+  font-weight: 400;
+  color: #bc0033;
   display: inline-block;
+  -webkit-text-stroke: 3px #ffe33b;
+  paint-order: stroke fill;
+  letter-spacing: 0.15rem;
+}
 
-  /* Layered retro flat drop shadow effect (Black border + deep red shadow) */
-  text-shadow:
-    -2px -2px 0 #ffe33b,
-    2px -2px 0 #ffe33b,
-    -2px 2px 0 #ffe33b,
-    2px 2px 0 #ffe33b,
-    1px 2px 0 #dd0000; /* Deep red-orange trailing shadow block */
-
-  letter-spacing: 5px;
+#meters .credit-meter {
+  filter: drop-shadow(0.6px 2px #000);
 }

@@ -19,7 +19,7 @@ function HandTitle({ gameState, title }: HandTitleProps) {
           isInitialWin
             ? "initial-hand-rank"
             : isResolvedWin
-              ? "casino-font"
+              ? "credit-meter"
               : ""
         }
       >
